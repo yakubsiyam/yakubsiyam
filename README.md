@@ -1,6 +1,6 @@
 <a href="https://yakubsiyam.vercel.app"><img src="assets/banner.png" alt="I build products from the API to the screen. Yakub Siyam, full-stack software engineer." width="100%"></a>
 
-I'm a full-stack software engineer in Dhaka, Bangladesh, working at **Amromed LLC**. I use Java and Spring Boot on the server, and TypeScript, React and Next.js in the browser.
+I'm a full-stack software engineer in Dhaka, Bangladesh. I use Java and Spring Boot on the server, and TypeScript, React and Next.js in the browser.
 
 **[Portfolio](https://yakubsiyam.vercel.app)** &nbsp;&nbsp; **[Résumé](https://yakubsiyam.vercel.app/resume)** &nbsp;&nbsp; **[Email](mailto:yakubalisiyam@gmail.com)** &nbsp;&nbsp; **[X](https://x.com/YakubSiyam)**
 
@@ -34,15 +34,6 @@ I'm a full-stack software engineer in Dhaka, Bangladesh, working at **Amromed LL
 
 ## What I work with
 
-| | |
-| --- | --- |
-| **Back end** | Java, Spring Boot, Node.js, Express, REST APIs |
-| **Front end** | TypeScript, JavaScript, React, Next.js, Redux Toolkit, Tailwind CSS |
-| **Data and sign-in** | MongoDB, Mongoose, Zod, JWT, Firebase Auth |
-
-## Experience
-
-| Role | Company | Dates |
-| --- | --- | --- |
-| Software engineer | Amromed LLC | Aug 2022 – Present |
-| JavaScript full-stack developer | Waiterio LLC, London | Dec 2021 – Aug 2022 |
+- **Back end**: Java, Spring Boot, Node.js, Express, REST APIs
+- **Front end**: TypeScript, JavaScript, React, Next.js, Redux Toolkit, Tailwind CSS
+- **Data and sign-in**: MongoDB, Mongoose, Zod, JWT, Firebase Auth
